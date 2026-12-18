@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">Kitaplığım</string>
+    <string name="kimlik_satiri">BPR251 Ödev 2 | Mert Alibaş | 250053432</string>
+
+    <!-- Liste Ekranı -->
+    <string name="liste_baslik">Kitaplığım</string>
+    <string name="tur_tumu">Tümü</string>
+    <string name="ozet_satiri">%1$d kitap · %2$d okundu · %3$d sayfa okundu</string>
+    <string name="bos_liste">Bu seçimde kitap yok.</string>
+    <string name="kitap_ekle">Kitap ekle</string>
+    <string name="henuz_baslanmadi">Henüz başlanmadı</string>
+    <string name="sayfa_durumu">%1$d / %2$d sayfa (%%%3$d)</string>
+    <string name="okundu_etiketi">✓ Okundu</string>
+    <string name="okundu_puanli">✓ Okundu · %1$s</string>
+
+    <!-- Detay Ekranı -->
+    <string name="detay_baslik">Kitap Detayı</string>
+    <string name="geri_don">Geri</string>
+    <string name="kitap_bulunamadi">Kitap bulunamadı</string>
+    <string name="yazar_etiketi">Yazar: %1$s</string>
+    <string name="tur_etiketi">Tür: %1$s</string>
+    <string name="toplam_sayfa_etiketi">Toplam sayfa: %1$d</string>
+    <string name="durum_basla">Başlamaya ne dersin?</string>
+    <string name="durum_guzel">Güzel gidiyor</string>
+    <string name="durum_yari">Yarıyı geçtin</string>
+    <string name="durum_bitti">Tebrikler, bitirdin!</string>
+    <string name="okunan_sayfa_label">Okunan sayfa</string>
+    <string name="guncelle">Güncelle</string>
+    <string name="sayfa_guncelleme_hatasi">Lütfen 0 ile %1$d arasında geçerli bir sayı girin.</string>
+    <string name="puan_baslik">Puanınız (1–5)</string>
+    <string name="puan_bilgi">Puan vermek için kitabı bitirmiş olmalısınız.</string>
+    <string name="paylas">Paylaş</string>
+    <string name="paylas_secici">Kitabı paylaş</string>
+    <string name="paylas_metni">%1$s — %2$s</string>
+    <string name="sil">Sil</string>
+
+    <!-- Ekle Ekranı -->
+    <string name="ekle_baslik">Yeni Kitap Ekle</string>
+    <string name="kitap_adi_label">Kitap adı</string>
+    <string name="yazar_label">Yazar</string>
+    <string name="sayfa_sayisi_label">Sayfa sayısı</string>
+    <string name="tur_sec_label">Tür seçin</string>
+    <string name="kaydet">Kaydet</string>
+    <string name="ekle_sayfa_hatasi">Sayfa sayısı 1 ile 5000 arasında olmalıdır.</string>
+</resources>
